@@ -1,0 +1,3 @@
+﻿  sam.cpp
+E:\лаби іпз\лаби оп\lab20\sam\sam.cpp(16,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  sam.vcxproj -> E:\лаби іпз\лаби оп\lab20\x64\Debug\sam.exe
